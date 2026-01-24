@@ -58,6 +58,8 @@
 
 ###
 
-<p align="left">Além da faculdade, também fiz cursos profissionalizantes na área. aqui estão alguns deles:<br>- Desenvolvimento Web Completo ( Concluido )<br>- Java do zero ao profissional  ( Concluido )<br>- Java completo Programação Orientada a Objetos ( em andamento )<br>- Arquitetura de Redes  ( Concluido )<br>- Análise e Ciência de dados ( em andamento )</p>
+<p align="left">
+  Desenvolvedor Full Stack focado no ecossistema Java. Atualmente desenvolvendo sistemas de larga escala na SDE e explorando arquitetura de microsserviços."
+  Além da faculdade, também fiz cursos profissionalizantes na área. aqui estão alguns deles:<br>- Desenvolvimento Web Completo ( Concluido )<br>- Java do zero ao profissional  ( Concluido )<br>- Java completo Programação Orientada a Objetos ( em andamento )<br>- Arquitetura de Redes  ( Concluido )<br>- Análise e Ciência de dados ( em andamento )</p>
 
 ###
