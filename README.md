@@ -1,4 +1,4 @@
-<h2 align="left">Olá, me chamo Math.<br>sou de Fortaleza-CE<br>trabalho como Desenvolvedor/ T.I<br>Curso Análise e Desenvolvimento de Sistemas.</h2>
+<h2 align="left">Olá, me chamo Math.<br>Sou de Fortaleza-CE<br>trabalho como Desenvolvedor/ T.I<br>Curso Análise e Desenvolvimento de Sistemas.</h2>
 
 ###
 
